@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+body{
+    background-color:#c98b8c;
+    color: #6d4540;
+}
+
+header{
+    background-image:url('hbg.webp');
+    text-align: left;
+    background-size: cover; 
+    font-family:Forte;
+    font-style: italic;
+    color:aliceblue;
+    padding: 50px;
+    
+}
+nav ul{
+    list-style:none;
+}
+
+nav ul li{
+    background-color: #a7675f;
+    box-shadow: 0 0 10px 15px #a7675f ;
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a{
+   
+    color:aliceblue;
+    text-decoration: none;
+    font-size: 18px;
+  
+}
+
+nav ul li a:hover{
+    color:#2e1e12;
+}
+
+
+
+
+.feature-box{
+    
+    display:inline-block;
+    padding: 20px;
+    background:#c98b8c;
+    color:antiquewhite;
+    margin:10px;
+  border-top-left-radius:60px ;
+  border-bottom-right-radius: 60px;
+    box-shadow: 0px 0px 15px 0px rgba(0,0,0,1);
+
+}
+
+.feature-box:hover{
+    box-shadow: 10px 0px 20px rgba(0,0,0,1);   
+}
+#contact p{
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+p{
+    color:#864c44;
+    font-size: 40px;
+    text-align: center;
+}
+h1{
+    color:#7c3d2b;
+}
+.flimages{
+    
+     height: 300px;
+     display: inline;
+   
+h2{
+    color: #7c3d2b;
+}
+img {
+
+    border-radius: 30px;
+}
+@media(max-width:768px){
+    .feature-box{
+        width:100%;
+        margin: 10px 0;
+    }
+}
